@@ -1,0 +1,7 @@
+/vendor
+/node_modules
+.env
+uploads/
+credentials/
+*.json
+credentials/scholaradrive-495814-b9dfa05a14ae.json
